@@ -5,20 +5,24 @@ title: "Mecánica de Fluidos"
 Apuntes de clase, ejercicios resueltos y herramientas interactivas de mecánica de fluidos e hidráulica.
 Pensado para leerse en el celular y para proyectarse en el aula.
 
-## Unidades
+## Temas
 
-| Unidad | Tema | Material |
-|:-------|:-----|:--------:|
-| —      | Aún no hay unidades publicadas | — |
+Cada tema tiene dos materiales: la **guía de estudio** (apuntes, ejercicios resueltos y calculadora) y la **presentación de clase** para proyectar y anotar en vivo.
+
+| Tema | Guía de estudio | Presentación de clase |
+|:-----|:----------------|:----------------------|
+| — | Aún no hay temas publicados | — |
 
 <!--
-Al crear cada unidad en `unidades/`, añade su fila así:
+Al crear cada tema en `temas/`, añade su fila así y crea también su
+presentación en `presentaciones/`:
 
-| [01](unidades/01-propiedades-fluidos.qmd) | Propiedades de los fluidos | Apuntes + 3 ejercicios |
+| 01 · Propiedades de los fluidos | [Guía de estudio](temas/01-propiedades-fluidos.qmd) | [Presentación de clase](presentaciones/01-propiedades-fluidos.html) |
 -->
 
 ::: {.callout-tip collapse="true" title="Cómo usar este sitio"}
-- En el celular, abre el menú lateral para saltar entre unidades.
+- En el celular, abre el menú lateral para saltar entre temas.
 - Las pistas y las resoluciones están plegadas: ábrelas después de intentar el ejercicio.
-- Al final de cada unidad encontrarás una herramienta interactiva para variar los datos.
+- Al final de cada tema encontrarás una herramienta interactiva para variar los datos.
+- Para la clase proyectada, abre la presentación: avanza con la barra espaciadora y usa la pizarra para anotar sobre las diapositivas.
 :::
